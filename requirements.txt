@@ -1,0 +1,33 @@
+# Python Dependencies for ML Yazaki Charges Analysis
+
+## Core Data Science & ML Libraries
+pandas>=1.5.0
+numpy>=1.23.0
+scikit-learn>=1.2.0
+matplotlib>=3.7.0
+seaborn>=0.12.0
+
+## Time Series Analysis
+statsmodels>=0.14.0
+
+## Jupyter & Notebook Support
+jupyter>=1.0.0
+ipython>=8.0.0
+ipykernel>=6.0.0
+notebook>=6.5.0
+
+## Data Processing & Utilities
+python-dateutil>=2.8.0
+
+## Optional: For enhanced visualizations
+plotly>=5.13.0
+
+## Development & Testing (Optional)
+pytest>=7.0.0
+black>=23.0.0
+flake8>=6.0.0
+
+# Notes:
+# - All libraries are compatible with Python 3.8+
+# - Install with: pip install -r requirements.txt
+# - For development: pip install -r requirements.txt --extras all
